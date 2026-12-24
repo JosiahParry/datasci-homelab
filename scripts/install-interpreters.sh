@@ -31,7 +31,7 @@ main() {
   sudo apt-get install -y "$tmp/$deb"
   rm -rf "$tmp"
 
-  echo "🎉 Done ✔️ To refresh your PATH run: exec bash -l"
+  echo "Done! To refresh your PATH run: exec bash -l"
 }
 
 main "$@"

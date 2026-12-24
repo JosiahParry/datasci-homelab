@@ -1,4 +1,4 @@
-sudo apt install \
+sudo apt install -y \
   libgit2-dev libxml2-dev libharfbuzz-dev libfreetype-dev libfontconfig-dev \
   libgdal-dev libproj-dev libgeos-dev libjq-dev libmagick++-dev \
   libnetcdf-dev libfribidi-dev jags libglpk-dev libpng-dev \
